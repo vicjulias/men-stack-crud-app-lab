@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit <%= plant.name %></title>
+</head>
+<body>
+    <h1>Edit <%= plant.name %></h1>
+    <form action="/plants/<%= plant._id %>?_method=PUT" method="POST">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" value="<%= plant.name %>" required><br>
+        <label for="description">Description:</label><br>
+        <textarea id="description" name="description" required><%= plant.description %></textarea><br>
+        <label for="image">Image URL:</label><br>
+        <input type="text" id="image" name="image" value="<%= plant.image || '' %>"><br><br>
+        <button type="submit">Update Plant</button>
+    </form>
+    <a href="/plants/<%= plant._id %>">Cancel</a>
+</body>
+</html>

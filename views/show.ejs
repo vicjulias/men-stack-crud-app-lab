@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><%= plant.name %></title>
+</head>
+<body>
+    <h1><%= plant.name %></h1>
+    <% if (plant.image) { %>
+        <img src="<%= plant.image %>" alt="<%= plant.name %>" width="300"><br>
+    <% } %>
+    <p><%= plant.description %></p>
+    <a href="/plants/<%= plant._id %>/edit">Edit Plant</a>
+    <form action="/plants/<%= plant._id %>?_method=DELETE" method="POST" style="display:inline;">
+        <button type="submit">Delete Plant</button>
+    </form>
+    <a href="/plants">Back to All Plants</a>
+</body>
+</html>

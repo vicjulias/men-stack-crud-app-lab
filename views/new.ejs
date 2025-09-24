@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>New Plant</title>
+</head>
+<body>
+    <h1>Add a New Plant</h1>
+    <form action="/plants" method="POST">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br>
+        <label for="description">Description:</label><br>
+        <textarea id="description" name="description" required></textarea><br>
+        <label for="image">Image URL:</label><br>
+        <input type="text" id="image" name="image"><br><br>
+        <button type="submit">Create Plant</button>
+    </form>
+    <a href="/plants">Back to Plants</a>
+</body>
+</html>

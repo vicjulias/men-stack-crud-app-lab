@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Plant Index</title>
+</head>
+<body>
+    <h1>All Plants</h1>
+    <a href="/plants/new">Add a New Plant</a>
+    <ul>
+        <% plants.forEach(plant => { %>
+            <li>
+                <h3><a href="/plants/<%= plant._id %>"><%= plant.name %></a></h3>
+                <p><%= plant.description %></p>
+            </li>
+        <% }); %>
+    </ul>
+</body>
+</html>
